@@ -1,0 +1,18 @@
+{
+  "mode": "lightweight",
+  "seed": 42,
+  "summaries": [
+    {
+      "method": "rag_top3",
+      "count": 20,
+      "rouge_l_f1": 0.6875,
+      "bertscore_f1": 0.6781
+    },
+    {
+      "method": "qlora_rank8_simulated",
+      "count": 20,
+      "rouge_l_f1": 0.963,
+      "bertscore_f1": 0.96
+    }
+  ]
+}
